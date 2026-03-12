@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+
+    <title>تحميل إدارة الورش - ورشة بلس</title>
+
+    <style>
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+        body {
+
+            background: #ffffff;
+
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+            min-height: 100vh;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 16px;
+
+        }
+
+        .container {
+
+            max-width: 480px;
+
+            width: 100%;
+
+            margin: 0 auto;
+
+        }
+
+        .app-card {
+
+            background: white;
+
+            border-radius: 32px;
+
+            padding: 32px 20px;
+
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+
+            border: 1px solid #f0f0f0;
+
+            text-align: center;
+
+        }
+
+        .icon-section {
+
+            margin-bottom: 24px;
+
+        }
+
+        .app-icon {
+
+            width: 104px;
+
+            height: 104px;
+
+            border-radius: 26px;
+
+            object-fit: cover;
+
+            background: #f8f8f8;
+
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+
+            display: block;
+
+            margin: 0 auto;
+
+        }
+
+        h1 {
+
+            font-size: 28px;
+
+            font-weight: 700;
+
+            color: #1a1a1a;
+
+            margin-top: 12px;
+
+            margin-bottom: 4px;
+
+        }
+
+        .version {
+
+            color: #888;
+
+            font-size: 14px;
+
+            margin-bottom: 32px;
+
+        }
+
+        .download-btn {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            width: 100%;
+
+            padding: 16px 20px;
+
+            margin-bottom: 12px;
+
+            border-radius: 20px;
+
+            text-decoration: none;
+
+            color: #1a1a1a;
+
+            background: #f8f8f8;
+
+            border: 1px solid #eee;
+
+            transition: all 0.2s ease;
+
+        }
+
+        .download-btn:active {
+
+            background: #f0f0f0;
+
+            transform: scale(0.98);
+
+        }
+
+        .btn-content {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 16px;
+
+        }
+
+        .svg-icon {
+
+            width: 28px;
+
+            height: 28px;
+
+            fill: #1a1a1a;
+
+            display: flex;
+
+            align-items: center;
+
+        }
+
+        .btn-text-group {
+
+            display: flex;
+
+            flex-direction: column;
+
+            align-items: flex-start;
+
+        }
+
+        .btn-title {
+
+            font-weight: 600;
+
+            font-size: 16px;
+
+        }
+
+        .btn-sub {
+
+            color: #666;
+
+            font-size: 12px;
+
+        }
+
+        .arrow-svg {
+
+            width: 18px;
+
+            height: 18px;
+
+            fill: #999;
+
+        }
+
+        .help-section {
+
+            margin-top: 32px;
+
+            padding-top: 20px;
+
+            border-top: 1px solid #f0f0f0;
+
+        }
+
+        .help-text {
+
+            color: #666;
+
+            font-size: 13px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 8px;
+
+        }
+
+        .quick-links {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 12px;
+
+            margin-top: 24px;
+
+        }
+
+        .quick-link {
+
+            color: #666;
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            padding: 8px 16px;
+
+            background: #f5f5f5;
+
+            border-radius: 30px;
+
+            transition: background 0.2s;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="app-card">
+
+            <div class="icon-section">
+
+                <img src="https://up6.cc/2026/03/177328279512041.png" alt="ورشة بلس" class="app-icon">
+
+                <h1> </h1>
+
+                <div class="version">الإصدار 1.0</div>
+
+            </div>
+
+            <a href="https://apk.e-droid.net/apk/app3747914-9qf3vc.apk?v=3" class="download-btn" target="_blank">
+
+                <div class="btn-content">
+
+                    <div class="svg-icon">
+
+                        <svg viewBox="0 0 24 24"><path d="M17.523 15.3414C17.0609 15.3414 16.6865 14.967 16.6865 14.5049C16.6865 14.0428 17.0609 13.6684 17.523 13.6684C17.9851 13.6684 18.3595 14.0428 18.3595 14.5049C18.3595 14.967 17.9851 15.3414 17.523 15.3414ZM6.47702 15.3414C6.01492 15.3414 5.64052 14.967 5.64052 14.5049C5.64052 14.0428 6.01492 13.6684 6.47702 13.6684C6.93912 13.6684 7.31352 14.0428 7.31352 14.5049C7.31352 14.967 6.93912 15.3414 6.47702 15.3414ZM17.8634 11.2335L19.2259 8.87352C19.346 8.66548 19.2748 8.40058 19.0668 8.28051C18.8587 8.16043 18.5938 8.23164 18.4737 8.43969L17.0911 10.8344C15.6552 10.1802 13.9113 9.7915 12 9.7915C10.0887 9.7915 8.34484 10.1802 6.90892 10.8344L5.52627 8.43969C5.40619 8.23164 5.14129 8.16043 4.93325 8.28051C4.7252 8.40058 4.654 8.66548 4.77408 8.87352L6.13657 11.2335C3.37424 12.825 1.54346 15.7119 1.54346 19.0435H22.4565C22.4565 15.7119 20.6258 12.825 17.8634 11.2335Z"/></svg>
+
+                    </div>
+
+                    <div class="btn-text-group">
+
+                        <span class="btn-title">تحميل للأندرويد</span>
+
+                        <span class="btn-sub">تثبيت مباشر APK</span>
+
+                    </div>
+
+                </div>
+
+                <div class="arrow-svg">
+
+                    <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+
+                </div>
+
+            </a>
+
+            <a href="https://fay7ar.github.io/warshaplus.team/" class="download-btn" target="_blank">
+
+                <div class="btn-content">
+
+                    <div class="svg-icon">
+
+                        <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.1 2.48-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .76-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.2 17.08 2.93 12.53 4.67 9.5c.87-1.51 2.41-2.47 4.11-2.49 1.29-.02 2.51.87 3.3.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.35 2.8M13 3.5c.73-.89 1.22-2.11 1.09-3.33-1.05.04-2.31.7-3.07 1.58-.68.78-1.28 2.03-1.11 3.22 1.17.09 2.35-.58 3.09-1.47z"/></svg>
+
+                    </div>
+
+                    <div class="btn-text-group">
+
+                        <span class="btn-title">نسخة الآيفون</span>
+
+                        <span class="btn-sub">تطبيق الويب السريع</span>
+
+                    </div>
+
+                </div>
+
+                <div class="arrow-svg">
+
+                    <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+
+                </div>
+
+            </a>
+
+            <a href="https://fay7ar.github.io/warshaplus.team/" class="download-btn" target="_blank">
+
+                <div class="btn-content">
+
+                    <div class="svg-icon">
+
+                        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+
+                    </div>
+
+                    <div class="btn-text-group">
+
+                        <span class="btn-title">فتح عبر المتصفح</span>
+
+                        <span class="btn-sub">لأجهزة الكمبيوتر والتابلت</span>
+
+                    </div>
+
+                </div>
+
+                <div class="arrow-svg">
+
+                    <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+
+                </div>
+
+            </a>
+
+            <div class="help-section">
+
+                <div class="help-text">
+
+                    <span>اختر النسخة المتوافقة مع جهازك للبدء</span>
+
+                </div>
+
+            </div>
+
+            <div class="quick-links">
+
+                <a href="https://apk.e-droid.net/apk/app3747914-9qf3vc.apk?v=3" class="quick-link">رابط APK احتياطي</a>
+
+                <a href="https://wa.me/0928666754" class="quick-link">الدعم الفني</a>
+
+            </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 24px; color: #aaa; font-size: 12px; letter-spacing: 1px;">
+
+            WARSHA PLUS © 2026
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+
